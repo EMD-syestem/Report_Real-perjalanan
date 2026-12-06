@@ -1,0 +1,709 @@
+/* =========================================================
+   BODY - FUTURISTIC BACKGROUND
+========================================================= */
+
+body {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0;
+
+  font-family: "Inter", sans-serif;
+  color: var(--text-primary);
+
+  /* Wallpaper + efek pencahayaan futuristik */
+  background:
+    linear-gradient(
+      180deg,
+      rgba(3, 9, 20, 0.48) 0%,
+      rgba(5, 12, 25, 0.30) 45%,
+      rgba(3, 8, 18, 0.68) 100%
+    ),
+
+    radial-gradient(
+      ellipse at 50% 15%,
+      rgba(30, 110, 190, 0.25),
+      transparent 65%
+    ),
+
+    radial-gradient(
+      ellipse at 50% 90%,
+      rgba(40, 150, 220, 0.22),
+      transparent 60%
+    ),
+
+    url("https://raw.githubusercontent.com/EMD-syestem/MNT-Projek--indoper/main/web.jpg");
+
+  background-color: #070d18;
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  background-attachment: fixed;
+
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+
+/* =========================================================
+   REPORT TOTAL REAL PERJALANAN
+   FUTURISTIC 3D THICK GLASSMORPHISM
+========================================================= */
+
+#realPerjalananReportSection {
+  position: relative;
+  isolation: isolate;
+
+  width: calc(100% - 76px);
+  max-width: none;
+
+  min-height: 900px;
+  margin: 25px auto;
+  padding: 28px;
+
+  box-sizing: border-box;
+  overflow: hidden;
+  border: 1.5px solid rgba(210, 240, 255, 0.42);
+  border-radius: 22px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255,255,255,0.15),
+      rgba(110,180,230,0.045) 35%,
+      rgba(3,15,35,0.68) 100%
+    );
+
+  backdrop-filter: blur(22px) saturate(150%);
+  -webkit-backdrop-filter: blur(22px) saturate(150%);
+
+  box-shadow:
+    0 25px 55px rgba(0,0,0,0.48),
+    0 10px 20px rgba(0,0,0,0.30),
+    inset 0 2px 2px rgba(255,255,255,0.35),
+    inset 0 -5px 12px rgba(0,0,0,0.32),
+    inset 2px 0 5px rgba(255,255,255,0.12),
+    0 0 25px rgba(35,150,255,0.12);
+}
+
+/* Cahaya bagian atas */
+#realPerjalananReportSection::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 5%;
+  width: 90%;
+  height: 2px;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255,255,255,0.9),
+    rgba(100,200,255,0.8),
+    transparent
+  );
+
+  box-shadow: 0 0 18px rgba(80,190,255,0.7);
+  pointer-events: none;
+}
+
+/* Cahaya ambient */
+#realPerjalananReportSection::after {
+  content: "";
+  position: absolute;
+  width: 400px;
+  height: 250px;
+  top: -130px;
+  right: -100px;
+
+  background: radial-gradient(
+    ellipse,
+    rgba(35,145,255,0.20),
+    transparent 70%
+  );
+
+  pointer-events: none;
+  z-index: -1;
+}
+
+
+/* =========================================================
+   JUDUL REPORT
+========================================================= */
+
+#realPerjalananReportSection h2 {
+  position: relative;
+  margin: 0 0 25px;
+  padding: 0 0 17px;
+
+  color: #eaf8ff;
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+
+  text-shadow:
+    0 2px 5px rgba(0,0,0,0.8),
+    0 0 15px rgba(70,180,255,0.45);
+
+  border-bottom: 1px solid rgba(180,225,255,0.25);
+}
+
+#realPerjalananReportSection h2::before {
+  content: "";
+  display: inline-block;
+
+  width: 5px;
+  height: 25px;
+  margin-right: 12px;
+
+  vertical-align: middle;
+  border-radius: 5px;
+
+  background: linear-gradient(
+    180deg,
+    #8ce8ff,
+    #168aff
+  );
+
+  box-shadow: 0 0 12px #36baff;
+}
+
+
+/* =========================================================
+   PANEL FILTER DAN TOMBOL
+========================================================= */
+
+#realPerjalananReportSection .action-buttons {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+
+  margin-bottom: 25px;
+  padding: 17px;
+
+  border: 1px solid rgba(210,240,255,0.25);
+  border-radius: 15px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(255,255,255,0.10),
+    rgba(20,75,125,0.15)
+  );
+
+  box-shadow:
+    inset 0 2px 3px rgba(255,255,255,0.15),
+    inset 0 -3px 7px rgba(0,0,0,0.25),
+    0 8px 18px rgba(0,0,0,0.25);
+}
+
+#realPerjalananReportSection .action-buttons label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  color: #c9eaff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+#realPerjalananReportSection input[type="date"] {
+  min-height: 39px;
+  padding: 0 12px;
+
+  color: #eaf8ff;
+  color-scheme: dark;
+
+  border: 1px solid rgba(170,220,255,0.38);
+  border-radius: 9px;
+
+  outline: none;
+
+  background: rgba(5,20,42,0.72);
+
+  box-shadow:
+    inset 0 2px 5px rgba(0,0,0,0.35),
+    0 2px 8px rgba(0,0,0,0.18);
+
+  transition: 0.25s ease;
+}
+
+#realPerjalananReportSection input[type="date"]:focus {
+  border-color: #54caff;
+
+  box-shadow:
+    0 0 0 2px rgba(55,170,255,0.15),
+    0 0 15px rgba(45,170,255,0.35);
+}
+
+/* Tombol */
+#realPerjalananReportSection .action-buttons button {
+  position: relative;
+
+  min-height: 40px;
+  padding: 0 19px;
+
+  color: #f0faff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+
+  border: 1px solid rgba(210,240,255,0.48);
+  border-radius: 10px;
+
+  background: linear-gradient(
+    145deg,
+    rgba(70,175,255,0.55),
+    rgba(15,75,150,0.75)
+  );
+
+  box-shadow:
+    inset 0 2px 2px rgba(255,255,255,0.35),
+    inset 0 -3px 5px rgba(0,0,0,0.25),
+    0 6px 12px rgba(0,0,0,0.35),
+    0 0 12px rgba(40,155,255,0.18);
+
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+#realPerjalananReportSection .action-buttons button:hover {
+  transform: translateY(-3px);
+
+  border-color: rgba(180,235,255,0.9);
+
+  background: linear-gradient(
+    145deg,
+    rgba(75,195,255,0.85),
+    rgba(20,100,190,0.9)
+  );
+
+  box-shadow:
+    inset 0 2px 3px rgba(255,255,255,0.45),
+    0 9px 20px rgba(0,0,0,0.4),
+    0 0 22px rgba(45,180,255,0.5);
+}
+
+#realPerjalananReportSection .action-buttons button:active {
+  transform: translateY(1px);
+}
+
+
+
+/* =========================================================
+   PANEL TABEL
+   SCROLL DATA SAJA - HEADER TETAP STICKY
+========================================================= */
+
+#realPerjalananReportSection .table-header {
+  position: relative;
+
+  width: 100%;
+
+  /* AREA TAMPUNG REPORT LEBIH PANJANG */
+  height: 750px;
+  max-height: 750px;
+
+  /* SCROLL VERTIKAL DAN HORIZONTAL */
+  overflow-x: auto;
+  overflow-y: auto;
+
+  border: 1px solid rgba(205,235,255,0.35);
+  border-radius: 15px;
+
+  background: linear-gradient(
+    145deg,
+    rgba(255,255,255,0.10),
+    rgba(10,30,55,0.48)
+  );
+
+  box-shadow:
+    inset 0 2px 4px rgba(255,255,255,0.18),
+    inset 0 -5px 12px rgba(0,0,0,0.30),
+    0 12px 25px rgba(0,0,0,0.35);
+}
+
+/* Tabel */
+#realPerjalananReportSection .report-table {
+  width: 100%;
+  min-width: 1050px;
+
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+/* Header kolom - TETAP DI ATAS SAAT DATA DI-SCROLL */
+#realPerjalananReportSection .report-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+
+  padding: 16px 13px;
+
+  color: #eaf8ff;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  text-align: center;
+  white-space: nowrap;
+
+  /* Background dibuat solid agar data tidak terlihat menembus header */
+  background: linear-gradient(
+    180deg,
+    rgba(65,155,220,0.98),
+    rgba(15,55,100,0.98)
+  );
+
+  border-bottom: 1px solid rgba(190,230,255,0.4);
+
+  box-shadow:
+    inset 0 2px 2px rgba(255,255,255,0.24),
+    inset 0 -3px 5px rgba(0,0,0,0.2);
+}
+
+/* Baris data */
+#realPerjalananReportSection .report-table tbody td {
+  padding: 13px 12px;
+
+  color: #dceeff;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+
+  border-bottom: 1px solid rgba(180,220,255,0.13);
+
+  background: rgba(5,20,40,0.30);
+
+  transition: all 0.25s ease;
+}
+
+#realPerjalananReportSection .report-table tbody tr:nth-child(even) td {
+  background: rgba(65,135,190,0.09);
+}
+
+#realPerjalananReportSection .report-table tbody tr:hover td {
+  color: #ffffff;
+
+  background: rgba(45,150,235,0.20);
+
+  box-shadow:
+    inset 0 1px rgba(255,255,255,0.12),
+    inset 0 -1px rgba(100,200,255,0.18);
+}
+
+
+/* =========================================================
+   FOTO KENDARAAN REPORT - LARGE 3D GLASS
+========================================================= */
+
+/* Lebar kolom foto */
+#realPerjalananReportSection .report-table tbody td:first-child {
+  width: 190px;
+  min-width: 190px;
+  padding: 15px 12px;
+  vertical-align: middle;
+}
+
+/* Foto kendaraan */
+#realPerjalananReportSection .report-table img,
+#realPerjalananReportSection .real-vehicle-photo {
+  display: block;
+
+  width: 170px;
+  height: 110px;
+
+  margin: auto;
+
+  object-fit: cover;
+  object-position: center;
+
+  border: 2px solid rgba(180,230,255,0.75);
+  border-radius: 13px;
+
+  background: rgba(5,20,40,0.85);
+
+  box-shadow:
+    0 7px 16px rgba(0,0,0,0.55),
+    inset 0 2px 4px rgba(255,255,255,0.3),
+    0 0 16px rgba(50,165,255,0.35),
+    0 0 28px rgba(50,165,255,0.12);
+
+  transition: all 0.3s ease;
+}
+
+/* Efek hover foto */
+#realPerjalananReportSection .real-vehicle-photo:hover {
+  transform: scale(1.08);
+
+  border-color: #8de4ff;
+
+  box-shadow:
+    0 10px 24px rgba(0,0,0,0.6),
+    0 0 25px rgba(50,185,255,0.7);
+}
+
+/* Placeholder jika foto tidak tersedia */
+#realPerjalananReportSection .real-no-photo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 170px;
+  height: 110px;
+
+  margin: auto;
+
+  color: #8baecb;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+
+  border: 1px dashed rgba(160,210,255,0.5);
+  border-radius: 13px;
+
+  background: rgba(5,20,40,0.65);
+}
+
+
+/* =========================================================
+   STATUS KENDARAAN
+========================================================= */
+
+#realPerjalananReportSection .report-table .status {
+  display: inline-block;
+
+  padding: 6px 12px;
+
+  border-radius: 20px;
+  border: 1px solid rgba(130,220,255,0.35);
+
+  color: #9eeaff;
+  background: rgba(20,130,200,0.18);
+
+  box-shadow: 0 0 10px rgba(30,160,255,0.12);
+}
+
+
+/* =========================================================
+   SCROLLBAR
+========================================================= */
+
+#realPerjalananReportSection .table-header::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+#realPerjalananReportSection .table-header::-webkit-scrollbar-track {
+  background: rgba(0,0,0,0.25);
+  border-radius: 10px;
+}
+
+#realPerjalananReportSection .table-header::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg,#167acb,#68d9ff);
+  border-radius: 10px;
+  border: 1px solid rgba(180,230,255,0.25);
+}
+
+#realPerjalananReportSection .table-header::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg,#269bea,#8ce8ff);
+}
+
+
+/* =========================================================
+   RESPONSIVE - TABLET
+========================================================= */
+
+@media (max-width: 1200px) {
+
+  #realPerjalananReportSection {
+    width: calc(100% - 60px);
+    max-width: none;
+  }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE - MOBILE
+========================================================= */
+
+@media (max-width: 768px) {
+
+  #realPerjalananReportSection {
+    width: calc(100% - 20px);
+    padding: 17px;
+    margin: 12px auto;
+  }
+
+  #realPerjalananReportSection h2 {
+    font-size: 17px;
+  }
+
+  #realPerjalananReportSection .action-buttons {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  #realPerjalananReportSection .action-buttons label {
+    justify-content: space-between;
+  }
+
+  #realPerjalananReportSection input[type="date"] {
+    width: 58%;
+    box-sizing: border-box;
+  }
+
+  #realPerjalananReportSection .action-buttons button {
+    width: 100%;
+  }
+
+  /* Scroll tabel pada layar kecil */
+  #realPerjalananReportSection .table-header {
+    max-height: 450px;
+    overflow-x: auto;
+    overflow-y: auto;
+  }
+
+  /* Foto kendaraan pada layar kecil */
+  #realPerjalananReportSection .report-table tbody td:first-child {
+    width: 145px;
+    min-width: 145px;
+  }
+
+  #realPerjalananReportSection .real-vehicle-photo,
+  #realPerjalananReportSection .report-table img,
+  #realPerjalananReportSection .real-no-photo {
+    width: 130px;
+    height: 85px;
+  }
+
+}
+
+/* =====================================================
+   LOADING OVERLAY REAL PERJALANAN
+===================================================== */
+
+.filter-loading-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+
+  display: none;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(2, 8, 20, 0.82);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.filter-loading-overlay.active {
+  display: flex;
+}
+
+.filter-loading-card {
+  width: 340px;
+  max-width: calc(100% - 40px);
+
+  padding: 30px 25px;
+
+  text-align: center;
+
+  border: 1px solid rgba(90, 190, 255, 0.5);
+  border-radius: 20px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(16, 45, 78, 0.98),
+      rgba(4, 13, 30, 0.98)
+    );
+
+  box-shadow:
+    0 0 30px rgba(0, 140, 255, 0.22),
+    inset 0 0 20px rgba(80, 170, 255, 0.08);
+}
+
+.filter-loading-spinner {
+  width: 55px;
+  height: 55px;
+
+  margin: 0 auto 20px;
+
+  border: 4px solid rgba(255,255,255,0.12);
+  border-top: 4px solid #35baff;
+  border-right: 4px solid #168cff;
+
+  border-radius: 50%;
+
+  animation: reportSpin 0.8s linear infinite;
+
+  box-shadow: 0 0 18px rgba(30,160,255,0.4);
+}
+
+@keyframes reportSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.filter-loading-card h3 {
+  margin: 0 0 10px;
+
+  color: #75d0ff;
+  font-size: 16px;
+  letter-spacing: 1.5px;
+}
+
+.filter-loading-card p {
+  margin: 0 0 20px;
+
+  color: #e1f3ff;
+  font-size: 13px;
+}
+
+.filter-loading-progress {
+  width: 100%;
+  height: 5px;
+
+  overflow: hidden;
+  border-radius: 10px;
+
+  background: rgba(255,255,255,0.12);
+}
+
+.filter-loading-progress div {
+  width: 35%;
+  height: 100%;
+
+  border-radius: 10px;
+  background: linear-gradient(
+    90deg,
+    #168cff,
+    #64dcff
+  );
+
+  animation: reportProgress 1.5s ease-in-out infinite;
+}
+
+@keyframes reportProgress {
+  0% {
+    transform: translateX(-110%);
+  }
+
+  100% {
+    transform: translateX(310%);
+  }
+}
+
+.filter-loading-card span {
+  display: block;
+  margin-top: 17px;
+
+  color: #9bbbd5;
+  font-size: 11px;
+}

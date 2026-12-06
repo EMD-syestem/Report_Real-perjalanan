@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Report Real perjalanan</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!-- ========================= REAL PERJALANAN REPORT ========================= -->
+
+<div id="realPerjalananReportSection" class="card main-content hidden">
+
+  <h2>REPORT TOTAL REAL PERJALANAN</h2>
+
+  <div class="action-buttons">
+
+    <label>
+      Dari:
+      <input type="date" id="dateFrom">
+    </label>
+
+    <label>
+      Sampai:
+      <input type="date" id="dateTo">
+    </label>
+
+   <button
+  type="button"
+  id="btnLoadRealPerjalanan"
+  onclick="loadRealPerjalananReport()">
+  🔍 Tampilkan
+</button>
+
+    <button type="button" onclick="downloadRealPerjalananExcel()">
+  ⬇️ Download Excel
+</button>
+
+  </div>
+
+  <div class="table-header">
+
+    <table class="report-table" id="realPerjalananTable">
+
+      <thead>
+        <tr>
+          <th>Photo kendaraan</th>
+          <th>Nopol</th>
+          <th>Total KM</th>
+          <th>Sisa KM</th>
+          <th>Estimasi Servis</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+
+      <tbody id="realPerjalananTableBody">
+
+        <tr>
+          <td colspan="6">
+            Pilih tanggal, kemudian tekan Tampilkan
+          </td>
+        </tr>
+
+      </tbody>
+
+    </table>
+    
+    <!-- LOADING OVERLAY REPORT -->
+<div id="filterLoadingOverlay" class="filter-loading-overlay">
+
+  <div class="filter-loading-card">
+
+    <div class="filter-loading-spinner"></div>
+
+    <h3>MEMUAT DATA REPORT</h3>
+
+    <p id="filterLoadingText">
+      Sedang mengambil seluruh data...
+    </p>
+
+    <div class="filter-loading-progress">
+      <div></div>
+    </div>
+
+    <span>Mohon tunggu, jangan tutup halaman.</span>
+
+  </div>
+
+</div>
+
+  </div>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/exceljs/dist/exceljs.min.js"></script>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
